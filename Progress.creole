@@ -51,7 +51,7 @@ Explanation for the "Supported by" column:
 ====Language
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |1-0-1|-std=c++03 -Wpedantic |||
-|1-0-2|unchecked (documen)|||
+|1-0-2|unchecked (document)|||
 |1-0-3|unchecked (document)|||
 
 ====Character sets
