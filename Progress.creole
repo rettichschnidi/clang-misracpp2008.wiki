@@ -443,12 +443,12 @@ Explanation for the "Supported by" column:
 
 ====Language support library - Other runtime support
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-7-1|Implemented|1 of 1| |
+|18-7-1|Implemented|1 of 1| The checker emits an error when <csignal> gets included. The usage of raise/signal/etc. itself is not checked. |
 
 ====Diagnostics library - Error numbers
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|19-3-1|Implemented|2 of 2| |
+|19-3-1|Implemented|2 of 2| On my system, "errno" is a macro. The plugin currently simply looks for a macro which is named "errno" and emits an error if it finds one.|
 
 ====Input/output library - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|27-0-1|Implemented|1 of 1| |
+|27-0-1|Implemented|1 of 1| The checker emits an error when <cstdio> gets included. The usage of gets/fopen/remove/rename/etc. itself is not checked.  |
