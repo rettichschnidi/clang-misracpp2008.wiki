@@ -2,16 +2,21 @@ This document describes if, how and how well each rule can be checked.
 
 To determine the performance of the checker for each rule, the examples provided
 by MISRA C++ 2008 gets used. This is by no means an exhaustive benchmark, but it
-gives an estimation of the current state.
+gives a rough estimation of the current state.
+
 Please note: Due to copyright concerns, this project does not contain copies of
 those examples. 
 
 Wherever the stock Clang compiler can enforce a rule at least partially, the
 appropriate argument to enable the check is given. It is recommended that all
-code gets compiled with the -Werror option enabled so a violation can not be
-missed.
-Unchecked rules can not|yet be checked at all. Rules marked as "To Be Defined"
-("TBD") have not yet been looked at.
+code gets compiled with the -Werror option enabled to make sure every violation
+gets detected.
+
+Explanation for the "Supported by" column:
+* unchecked: Rule can not yet be checked at all.
+* unchecked (document): Currently unchecked and most likely will never be checkable by a compiler.
+* TBD: Rule marked as "To Be Defined". Those rules have not yet been looked at at all.
+* -W...: Rule which can be checked by enabling the given option when invoking the compiler.
 
 ====Unnecessary constructs
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
