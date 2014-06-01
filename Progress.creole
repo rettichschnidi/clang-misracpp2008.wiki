@@ -435,7 +435,7 @@ Explanation for the "Supported by" column:
 
 ====Language support library - Implementation properties
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-2-1| TBD | | |
+|18-2-1| Implemented | 1 of 1 | The checker simply looks out for offsetof-expressions (OffsetOfExpr) and reports an error on each find.|
 
 ====Language support library - Dynamic memory management
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
