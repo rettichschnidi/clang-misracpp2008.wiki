@@ -439,7 +439,7 @@ Explanation for the "Supported by" column:
 
 ====Language support library - Dynamic memory management
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-4-1| TBD | | |
+|18-4-1| Implemented | 1 of 1 | Implementation is very basic and catches only the usage of new. The usage of C stuff like calloc, malloc, realloc and free do not trigger an error. Also, all hidden usage of the heap (done by the STL for example) does not get noticed.
 
 ====Language support library - Other runtime support
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
