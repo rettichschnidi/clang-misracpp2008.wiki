@@ -431,7 +431,7 @@ Explanation for the "Supported by" column:
 |18-0-2| TBD | | |
 |18-0-3| TBD | | |
 |18-0-4| TBD | | |
-|18-0-5| TBD | | |
+|18-0-5| implemented | 1 of 1 | Checker emits an error for each call to strcpy, strcmp, strcat, strchr, strspn, strcspn, strpbrk, strrchr, strstr, strtok and strlen. |
 
 ====Language support library - Implementation properties
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
