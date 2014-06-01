@@ -311,8 +311,8 @@ Explanation for the "Supported by" column:
 ====Virtual functions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |10-3-1| TBD | | |
-|10-3-2|Implemented|1 of 1| |
-|10-3-3|Implemented|1 of 1| |
+|10-3-2| implemented | 1 of 1 | |
+|10-3-3| implemented | 1 of 1 | |
 
 ====Member access control - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
@@ -435,20 +435,20 @@ Explanation for the "Supported by" column:
 
 ====Language support library - Implementation properties
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-2-1| Implemented | 1 of 1 | The checker simply looks out for offsetof-expressions (OffsetOfExpr) and reports an error on each find.|
+|18-2-1| implemented | 1 of 1 | The checker simply looks out for offsetof-expressions (OffsetOfExpr) and reports an error on each find.|
 
 ====Language support library - Dynamic memory management
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-4-1| Implemented | 1 of 1 | Implementation is very basic and catches only the usage of new. The usage of C stuff like calloc, malloc, realloc and free do not trigger an error. Also, all hidden usage of the heap (done by the STL for example) does not get noticed.
+|18-4-1| implemented | 1 of 1 | Implementation is very basic and catches only the usage of new. The usage of C stuff like calloc, malloc, realloc and free do not trigger an error. Also, all hidden usage of the heap (done by the STL for example) does not get noticed.
 
 ====Language support library - Other runtime support
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|18-7-1|Implemented|1 of 1| The checker emits an error when <csignal> gets included. The usage of raise/signal/etc. itself is not checked. |
+|18-7-1| implemented |1 of 1| The checker emits an error when <csignal> gets included. The usage of raise/signal/etc. itself is not checked. |
 
 ====Diagnostics library - Error numbers
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|19-3-1|Implemented|2 of 2| On my system, "errno" is a macro. The plugin currently simply looks for a macro which is named "errno" and emits an error if it finds one.|
+|19-3-1| implemented |2 of 2| On my system, "errno" is a macro. The plugin currently simply looks for a macro which is named "errno" and emits an error if it finds one.|
 
 ====Input/output library - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|27-0-1|Implemented|1 of 1| The checker emits an error when <cstdio> gets included. The usage of gets/fopen/remove/rename/etc. itself is not checked.  |
+|27-0-1| implemented |1 of 1| The checker emits an error when <cstdio> gets included. The usage of gets/fopen/remove/rename/etc. itself is not checked.  |
