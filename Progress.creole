@@ -428,7 +428,7 @@ Explanation for the "Supported by" column:
 ====Language support library - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |18-0-1| TBD | | |
-|18-0-2| TBD | | |
+|18-0-2| plugin | 1 of 1 | Checker emits an error for each call to atof, atoi and atol. |
 |18-0-3| plugin | 1 of 1 | Checker emits an error for each call to abort, exit, getenv and system. |
 |18-0-4| plugin | 0 of 1 | The checker emits an error when <ctime> gets included. The usage of clock/difftime/mktime/time etc. itself is not checked. |
 |18-0-5| plugin | 1 of 1 | Checker emits an error for each call to strcpy, strcmp, strcat, strchr, strspn, strcspn, strpbrk, strrchr, strstr, strtok and strlen. |
