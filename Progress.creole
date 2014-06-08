@@ -447,7 +447,7 @@ Explanation for the "Supported by" column:
 
 ====Diagnostics library - Error numbers
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|19-3-1| plugin |2 of 2| On my system, "errno" is a macro. The plugin currently simply looks for a macro which is named "errno" and emits an error if it finds one.|
+|19-3-1| plugin |2 of 2| The checker emits an error when "errno" gets used.|
 
 ====Input/output library - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
