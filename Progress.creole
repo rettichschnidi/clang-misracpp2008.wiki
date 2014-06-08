@@ -411,7 +411,7 @@ Explanation for the "Supported by" column:
 ====Macro replacement
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |16-3-1| plugin | 4 of 4 | |
-|16-3-2| TBD | | |
+|16-3-2| plugin | 2 of 2 | |
 
 ====Pragma directive
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
