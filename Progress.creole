@@ -415,7 +415,7 @@ Explanation for the "Supported by" column:
 
 ====Pragma directive
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|16-6-1| TBD | | |
+|16-6-1| unchecked (document) | | Maybe it would be useful to have the plugin generating a list of all #pragma occurrences? |
 
 ====Library introduction - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
