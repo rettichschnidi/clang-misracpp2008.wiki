@@ -419,7 +419,7 @@ Explanation for the "Supported by" column:
 
 ====Library introduction - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|17-0-1| TBD | | |
+|17-0-1| plugin | 1 of 1 | Checker emits an error for each #define or #undef to "__cplusplus", "__DATE__", "__FILE__", "__LINE__", "__STDC_HOSTED__", "__TIME__", "__STDC__", "__STDC_MB_MIGHT_NEQ_WC__", "__STDC_VERSION__", "__STDC_ISO_10646__", "__STDCPP_STRICT_POINTER_SAFETY__", "__STDCPP_THREADS__", "define", "errno" and "assert". In addition, user-defined macros which a trailing underscore are forbidden. \\Please note: In addition to the C++03 macros, the ones from C++11 are checked as well.|
 |17-0-2| TBD | | |
 |17-0-3| TBD | | |
 |17-0-4| unchecked (document) | | |
