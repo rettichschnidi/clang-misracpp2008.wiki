@@ -422,7 +422,7 @@ Explanation for the "Supported by" column:
 |17-0-1| TBD | | |
 |17-0-2| TBD | | |
 |17-0-3| TBD | | |
-|17-0-4| TBD | | |
+|17-0-4| unchecked (document) | | |
 |17-0-5| TBD | | |
 
 ====Language support library - General
