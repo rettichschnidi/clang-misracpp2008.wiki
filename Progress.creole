@@ -410,7 +410,7 @@ Explanation for the "Supported by" column:
 
 ====Macro replacement
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|16-3-1| TBD | | |
+|16-3-1| plugin | 4 of 4 | |
 |16-3-2| TBD | | |
 
 ====Pragma directive
