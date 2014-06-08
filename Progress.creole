@@ -423,7 +423,7 @@ Explanation for the "Supported by" column:
 |17-0-2| TBD | | |
 |17-0-3| TBD | | |
 |17-0-4| unchecked (document) | | |
-|17-0-5| TBD | | |
+|17-0-5| plugin | 2 of 2 | Checker emits an error for each call to setjmp and longjmp. |
 
 ====Language support library - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
