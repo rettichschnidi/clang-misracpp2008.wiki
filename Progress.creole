@@ -17,6 +17,7 @@ Explanation for the "Supported by" column:
 * unchecked (document): Currently unchecked and most likely will never be checkable by a compiler.
 * TBD: Rule marked as "To Be Defined". Those rules have not yet been looked at at all.
 * -W...: Rule which can be checked by enabling the given option when invoking the compiler.
+* plugin: The plugin developed by this project is able to check this rule.
 
 ====Unnecessary constructs
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
