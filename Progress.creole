@@ -178,7 +178,7 @@ Explanation for the "Supported by" column:
 
 ====Logical AND operator
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|5-14-1| TBD | | |
+|5-14-1| plugin | 1 of 1 | Function calls are always treated as having side effects, even when this is not the case. |
 
 ====Assignment operators
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
