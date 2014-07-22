@@ -186,7 +186,7 @@ Explanation for the "Supported by" column:
 
 ====Comma operator
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|5-18-1| TBD | | |
+|5-18-1| plugin | 1 of 1| |
 
 ====Constant expressions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
