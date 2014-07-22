@@ -5,7 +5,7 @@ by MISRA C++ 2008 gets used. This is by no means an exhaustive benchmark, but it
 gives a rough estimation of the current state.
 
 Please note: Due to copyright concerns, this project does not contain copies of
-those examples. 
+those examples.
 
 Wherever the stock Clang compiler can enforce a rule at least partially, the
 appropriate argument to enable the check is given. It is recommended that all
