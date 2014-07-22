@@ -174,7 +174,7 @@ Explanation for the "Supported by" column:
 
 ====Shift operators
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|5-8-1| TBD | | |
+|5-8-1| plugin | 3 of 3 | Enabling -Wshift-count-negative and -Wshift-count-overflow does no harm, but works only for a few cases. Plugin (by nature) checks only constant bit-shift-counts! Should it produce a warning if the validity can not be verified statically? |
 
 ====Logical AND operator
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
