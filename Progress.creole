@@ -182,7 +182,7 @@ Explanation for the "Supported by" column:
 
 ====Assignment operators
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|5-17-1| TBD | | |
+|5-17-1|unchecked| | Reasoning about the semantic of an overloaded operator is hard! |
 
 ====Comma operator
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
