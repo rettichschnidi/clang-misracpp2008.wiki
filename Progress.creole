@@ -195,7 +195,7 @@ Explanation for the "Supported by" column:
 ====Expression statement
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |6-2-1| plugin | 3 of 3 | |
-|6-2-2| TBD | | |
+|6-2-2| plugin | 4 of 4 | |
 |6-2-3| TBD | | |
 
 ====Compound statement
