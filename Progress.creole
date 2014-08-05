@@ -317,7 +317,7 @@ Explanation for the "Supported by" column:
 
 ====Member access control - General
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|11-0-1| TBD | | |
+|11-0-1| plugin | 2 of 2 | Whether a class is POD or not is decided on C++11 rules. |
 
 ====Constructors
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
