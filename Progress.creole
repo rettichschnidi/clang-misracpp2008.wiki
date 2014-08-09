@@ -76,7 +76,7 @@ Explanation for the "Supported by" column:
 ====Identifiers
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |2-10-1| plugin | 9 of 10 | MISRA C++ 2008 PDF seems to be a little bit inconsistent, therefore we have a score of just 9 out of 10. |
-|2-10-2| TBD | | |
+|2-10-2| plugin | 2 of 2 | |
 |2-10-3| TBD | | |
 |2-10-4| TBD | | |
 |2-10-5| TBD | | |
