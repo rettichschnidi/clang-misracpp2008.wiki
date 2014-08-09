@@ -80,11 +80,11 @@ Explanation for the "Supported by" column:
 |2-10-3| unchecked | | Rule requires knowledge of the whole project. |
 |2-10-4| unchecked | | Rule requires knowledge of the whole project. |
 |2-10-5| unchecked | | Rule requires knowledge of the whole project. |
-|2-10-6| -Wpedantic -Werror | | When not supressed (-w), the compiler does warn about unknown escape sequences. |
+|2-10-6| TBD | | |
 
 ====Literals
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|2-13-1| TBD | | |
+|2-13-1| -Wpedantic -Werror | | When not supressed (-w), the compiler does warn about unknown escape sequences. |
 |2-13-2| TBD | | |
 |2-13-3| TBD | | |
 |2-13-4| TBD | | |
