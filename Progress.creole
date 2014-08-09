@@ -23,7 +23,7 @@ Explanation for the "Supported by" column:
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |0-1-1|-Wunreachable-code|2 of 2 | |
 |0-1-2|-Wtautological-compare|5 of 9| |
-|0-1-3|-Wunused-variable|1 of 3| By processing one file at a time this plugin can not reason about rules which require knowledge about the whole project. |
+|0-1-3|-Wunused-variable|1 of 3| Rule requires knowledge of the whole project. |
 |0-1-4|-Wunused-variable|2 of 3| |
 |0-1-5|unchecked| | |
 |0-1-6|unchecked| | |
@@ -77,9 +77,9 @@ Explanation for the "Supported by" column:
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |2-10-1| plugin | 9 of 10 | MISRA C++ 2008 PDF seems to be a little bit inconsistent, therefore we have a score of just 9 out of 10. |
 |2-10-2| plugin | 2 of 2 | |
-|2-10-3| unsupported | | By processing one file at a time this plugin can not reason about rules which require knowledge about the whole project. |
-|2-10-4| TBD | | |
-|2-10-5| TBD | | |
+|2-10-3| unchecked | | Rule requires knowledge of the whole project. |
+|2-10-4| unchecked | | Rule requires knowledge of the whole project. |
+|2-10-5| unchecked | | Rule requires knowledge of the whole project. |
 |2-10-6| TBD | | |
 
 ====Literals
