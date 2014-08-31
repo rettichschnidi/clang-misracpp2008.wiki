@@ -87,7 +87,7 @@ Explanation for the "Supported by" column:
 |2-13-1| -Wpedantic -Werror | | When not supressed (-w), the compiler does warn about unknown escape sequences. |
 |2-13-2| TBD | | |
 |2-13-3| plugin | 2 of 2 | 0x8000 needs to be corrected to 0x80000000 to trigger a rule violation on a 32 bit machine. |
-|2-13-4| TBD | | |
+|2-13-4| plugin | 6 of 6 | |
 |2-13-5| TBD | | |
 |3-1-1| TBD | | |
 |3-1-2| TBD | | |
