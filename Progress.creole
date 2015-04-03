@@ -95,10 +95,10 @@ Explanation for the "Supported by" column:
 
 ====One Definition Rule
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|3-2-1| TBD | | |
-|3-2-2| TBD | | |
-|3-2-3| TBD | | |
-|3-2-4| TBD | | |
+|3-2-1| unchecked | | Rule requires knowledge of the whole project. |
+|3-2-2| unchecked | | Rule requires knowledge of the whole project. |
+|3-2-3| unchecked | | Rule requires knowledge of the whole project. A workaround could be to simply disallow the extern keyword in non-header files?! |
+|3-2-4| unchecked | | Rule requires knowledge of the whole project. |
 
 ====Declarative regions and scope
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
