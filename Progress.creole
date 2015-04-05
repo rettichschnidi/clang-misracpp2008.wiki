@@ -110,7 +110,7 @@ Explanation for the "Supported by" column:
 
 ====Name lookup
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|3-4-1| TBD | | |
+|3-4-1| plugin | 1 of 1 | |
 
 ====Types
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
