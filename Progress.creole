@@ -114,7 +114,7 @@ Explanation for the "Supported by" column:
 
 ====Types
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|3-9-1| TBD | | |
+|3-9-1| TBD | | Has some tests in the test-wishlist directory. |
 |3-9-2| TBD | | |
 |3-9-3| TBD | | |
 
