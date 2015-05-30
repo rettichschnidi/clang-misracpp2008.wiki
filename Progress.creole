@@ -116,7 +116,7 @@ Explanation for the "Supported by" column:
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |3-9-1| TBD | | Has some tests in the test-wishlist directory. |
 |3-9-2| plugin | 0 of 0 | |
-|3-9-3| TBD | | |
+|3-9-3| unchecked | | This rule screams for taint analysis which is not available to clang plugins. |
 
 ====Integral promotions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
