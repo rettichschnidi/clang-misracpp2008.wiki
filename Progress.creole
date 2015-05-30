@@ -105,7 +105,7 @@ Explanation for the "Supported by" column:
 
 ====Declarative regions and scope
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|3-3-1| plugin | 1 of 1 | |
+|3-3-1| plugin | 1 of 1 | -Wmissing-variable-declarations detects declarations of non-static variables (not functions) without previous extern declaration. |
 |3-3-2| plugin | 1 of 1 | |
 
 ====Name lookup
