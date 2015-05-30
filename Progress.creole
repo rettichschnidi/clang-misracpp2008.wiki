@@ -120,7 +120,7 @@ Explanation for the "Supported by" column:
 
 ====Integral promotions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|4-5-1| TBD | | |
+|4-5-1| plugin | 4 of 4 | |
 |4-5-2| TBD | | |
 |4-5-3| TBD | | |
 
