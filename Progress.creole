@@ -293,7 +293,7 @@ Explanation for the "Supported by" column:
 
 ====Unions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|9-5-1| TBD | | |
+|9-5-1| plugin | 1 of 1 | |
 
 ====Bit-fields
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
