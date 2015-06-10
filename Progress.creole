@@ -331,7 +331,7 @@ Explanation for the "Supported by" column:
 ====Copying class objects
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
 |12-8-1| TBD | | |
-|12-8-2| TBD | | |
+|12-8-2| plugin | 1 of 1 | |
 
 ====Template declarations
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
