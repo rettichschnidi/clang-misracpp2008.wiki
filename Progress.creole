@@ -213,7 +213,7 @@ Explanation for the "Supported by" column:
 |6-4-4| TBD | | |
 |6-4-5| TBD | | |
 |6-4-6| TBD | | |
-|6-4-7| TBD | | |
+|6-4-7| -Wswitch-bool | 1 of 1 | |
 |6-4-8| TBD | | |
 
 ====Iteration statements
