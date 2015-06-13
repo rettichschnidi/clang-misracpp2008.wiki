@@ -126,8 +126,8 @@ Explanation for the "Supported by" column:
 
 ====Pointer conversions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|4-10-1| TBD | | |
-|4-10-2| TBD | | |
+|4-10-1| -Wnull-conversion | 1 of 1 | |
+|4-10-2| plugin | 1 of 1 | |
 
 ====Expressions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
