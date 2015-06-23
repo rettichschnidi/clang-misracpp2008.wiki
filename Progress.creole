@@ -383,7 +383,7 @@ Explanation for the "Supported by" column:
 
 ====Exception handling - Special functions
 |= Rule |= Supported by |= Conformity with vanilla examples |= Remarks |
-|15-5-1| TBD | | |
+|15-5-1| plugin | 1 of 1 | |
 |15-5-2| TBD | | |
 |15-5-3| TBD | | |
 
