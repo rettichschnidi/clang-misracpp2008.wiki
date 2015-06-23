@@ -134,7 +134,7 @@ Explanation for the "Supported by" column:
 |5-0-1| TBD | | |
 |5-0-2| TBD | | |
 |5-0-3| TBD | | |
-|5-0-4| TBD | | |
+|5-0-4| -Wsign-conversion | 2 of 2 | |
 |5-0-5| plugin | 2 of 2 | -Wfloat-conversion detects implicit float to int casts, but not vice-versa. |
 |5-0-6| -Wconversion | 1 of 1 | |
 |5-0-7| TBD | | |
